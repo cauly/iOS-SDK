@@ -103,7 +103,7 @@ typedef void (^CaulyInitHandler)(NSInteger resultCode, NSString * resultMessage,
 
 #define TEST_APP_CODE			(@"CAULY")
 
-#define CAULY_SDK_VERSION		(@"3.1.25")
+#define CAULY_SDK_VERSION		(@"3.1.26")
 
 #define CAULY_ERR_SUCCESS		(0)
 #define CAULY_ERR_FAILED		(1)
@@ -164,3 +164,5 @@ typedef enum {
 #define CaulyError_SERVER_ERROR			(500)
 #define CaulyError_NOT_ALLOW_INTERVAL	(-200)
 #define CaulyError_SDK_INNER_ERROR		(-100)
+// 전면·보상형 광고를 화면에 띄우지 못함 (광고 미준비, 부모 화면이 없거나 이미 다른 화면을 띄우는 중 등)
+#define CaulyError_SHOW_FAILED			(-300)

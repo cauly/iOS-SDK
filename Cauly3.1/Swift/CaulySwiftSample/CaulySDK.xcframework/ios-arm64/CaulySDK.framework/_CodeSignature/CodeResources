@@ -6,7 +6,7 @@
 	<dict>
 		<key>Headers/Cauly.h</key>
 		<data>
-		h4wzRyuONDiizETqGYvZGiuVLhQ=
+		R/BiO9RodgPNg4zEU2FjuhGzXTg=
 		</data>
 		<key>Headers/CaulyAdIdInfo.h</key>
 		<data>
@@ -26,7 +26,7 @@
 		</data>
 		<key>Headers/CaulyInterstitialAd.h</key>
 		<data>
-		aNzmib/6kn1Hc/2Xex/Jsev3Sds=
+		wEADzOEuKlNkbYpFr9aQg8AvemI=
 		</data>
 		<key>Headers/CaulyNativeAd.h</key>
 		<data>
@@ -38,7 +38,7 @@
 		</data>
 		<key>Headers/CaulyRewardAd.h</key>
 		<data>
-		FoD9B6ym7vQazOBB5ljJOsNgRhk=
+		1wciSTxRUtTnfoTIFyJJsEZuUWM=
 		</data>
 		<key>Headers/CaulySDK.h</key>
 		<data>
@@ -46,7 +46,7 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		wfrVFot0Xzs9LivkhnYzCKXORt8=
+		VfPyjuYzeSLs4EuuXezU6sN0wng=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -63,7 +63,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			2eBgGFYADibAa5xlxSWkIoTrLKCr97tKX/C8yVd29+Q=
+			2FQj4REPj2l99Rqr4uP33hPvRr+T6fCjqaXpqvAk0+8=
 			</data>
 		</dict>
 		<key>Headers/CaulyAdIdInfo.h</key>
@@ -98,7 +98,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			UN+KykEBULLTTQ8lMVmBWzWSIexkRfqJ6wFC3noTqxU=
+			g/7sBH9/MgJxSdekAJb2gfqq+ClXhrCVODmzjvPJACw=
 			</data>
 		</dict>
 		<key>Headers/CaulyNativeAd.h</key>
@@ -119,7 +119,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			d6DWddzMEx7gpUk+NXF1WHqVhXebwEpxTmTrkLgtjzI=
+			rfNXLgzzBQ5QHyM4yTIGhVYmyy91LCL0h1aVpfcL8P8=
 			</data>
 		</dict>
 		<key>Headers/CaulySDK.h</key>

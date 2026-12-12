@@ -26,6 +26,13 @@
 // Interstitial 형태의 광고가 보여지기 직전
 - (void)willShowInterstitialAd:(CaulyInterstitialAd *)interstitialAd;
 
+// Interstitial 형태의 광고가 실제로 화면에 보여졌을 때 (willShowInterstitialAd: 뒤)
+- (void)didShowInterstitialAd:(CaulyInterstitialAd *)interstitialAd;
+
+// Interstitial 형태의 광고를 화면에 띄우지 못했을 때 (errorCode: CaulyError_SHOW_FAILED)
+// 이 경우 didShowInterstitialAd: 와 didCloseInterstitialAd: 는 오지 않는다.
+- (void)didFailToShowInterstitialAd:(CaulyInterstitialAd *)interstitialAd errorCode:(int)errorCode errorMsg:(NSString *)errorMsg;
+
 // Interstitial 형태의 광고가 닫혔을 때
 - (void)didCloseInterstitialAd:(CaulyInterstitialAd *)interstitialAd;
 

@@ -6,11 +6,11 @@
 	<dict>
 		<key>ios-arm64/CaulySDK.framework/CaulySDK</key>
 		<data>
-		bUd+UU87foborlFqD0uyJVlmuek=
+		t26KrJuL4npXs3S1Nx229HKDgHU=
 		</data>
 		<key>ios-arm64/CaulySDK.framework/Headers/Cauly.h</key>
 		<data>
-		h4wzRyuONDiizETqGYvZGiuVLhQ=
+		R/BiO9RodgPNg4zEU2FjuhGzXTg=
 		</data>
 		<key>ios-arm64/CaulySDK.framework/Headers/CaulyAdIdInfo.h</key>
 		<data>
@@ -30,7 +30,7 @@
 		</data>
 		<key>ios-arm64/CaulySDK.framework/Headers/CaulyInterstitialAd.h</key>
 		<data>
-		aNzmib/6kn1Hc/2Xex/Jsev3Sds=
+		wEADzOEuKlNkbYpFr9aQg8AvemI=
 		</data>
 		<key>ios-arm64/CaulySDK.framework/Headers/CaulyNativeAd.h</key>
 		<data>
@@ -42,7 +42,7 @@
 		</data>
 		<key>ios-arm64/CaulySDK.framework/Headers/CaulyRewardAd.h</key>
 		<data>
-		FoD9B6ym7vQazOBB5ljJOsNgRhk=
+		1wciSTxRUtTnfoTIFyJJsEZuUWM=
 		</data>
 		<key>ios-arm64/CaulySDK.framework/Headers/CaulySDK.h</key>
 		<data>
@@ -50,7 +50,7 @@
 		</data>
 		<key>ios-arm64/CaulySDK.framework/Info.plist</key>
 		<data>
-		wfrVFot0Xzs9LivkhnYzCKXORt8=
+		VfPyjuYzeSLs4EuuXezU6sN0wng=
 		</data>
 		<key>ios-arm64/CaulySDK.framework/Modules/module.modulemap</key>
 		<data>
@@ -62,27 +62,27 @@
 		</data>
 		<key>ios-arm64/CaulySDK.framework/_CodeSignature/CodeResources</key>
 		<data>
-		PY3UD+1lQSC0W6GSNB0vFfZVM7g=
+		LdZ4yFweoapLKqN+vTJ4jjcQFfU=
 		</data>
 		<key>ios-arm64/dSYMs/CaulySDK.framework.dSYM/Contents/Info.plist</key>
 		<data>
-		ikd2BnMWUXQ8bQUDwpR6eeJydG8=
+		lQmaGP65FOXkovb0BtajJ79ciJQ=
 		</data>
 		<key>ios-arm64/dSYMs/CaulySDK.framework.dSYM/Contents/Resources/DWARF/CaulySDK</key>
 		<data>
-		PaNBFm4jGX3FBFvTo4c1V/xe8h8=
+		HgfVxtDMW+r+z8ZIF0wxyzXlj3c=
 		</data>
 		<key>ios-arm64/dSYMs/CaulySDK.framework.dSYM/Contents/Resources/Relocations/aarch64/CaulySDK.yml</key>
 		<data>
-		zD2zvdkdRY40VO7ifZnAh8egxro=
+		zWeheEzYmuyRwBEOZoq2VioInGU=
 		</data>
 		<key>ios-arm64_x86_64-simulator/CaulySDK.framework/CaulySDK</key>
 		<data>
-		GTQM/wqyIqlwXEmiz+Q3oPODgaM=
+		XbejFkwB7tkChF2fsKB4bhfaDr0=
 		</data>
 		<key>ios-arm64_x86_64-simulator/CaulySDK.framework/Headers/Cauly.h</key>
 		<data>
-		h4wzRyuONDiizETqGYvZGiuVLhQ=
+		R/BiO9RodgPNg4zEU2FjuhGzXTg=
 		</data>
 		<key>ios-arm64_x86_64-simulator/CaulySDK.framework/Headers/CaulyAdIdInfo.h</key>
 		<data>
@@ -102,7 +102,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/CaulySDK.framework/Headers/CaulyInterstitialAd.h</key>
 		<data>
-		aNzmib/6kn1Hc/2Xex/Jsev3Sds=
+		wEADzOEuKlNkbYpFr9aQg8AvemI=
 		</data>
 		<key>ios-arm64_x86_64-simulator/CaulySDK.framework/Headers/CaulyNativeAd.h</key>
 		<data>
@@ -114,7 +114,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/CaulySDK.framework/Headers/CaulyRewardAd.h</key>
 		<data>
-		FoD9B6ym7vQazOBB5ljJOsNgRhk=
+		1wciSTxRUtTnfoTIFyJJsEZuUWM=
 		</data>
 		<key>ios-arm64_x86_64-simulator/CaulySDK.framework/Headers/CaulySDK.h</key>
 		<data>
@@ -122,7 +122,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/CaulySDK.framework/Info.plist</key>
 		<data>
-		rFK5VWpGFCkn78zoyXzFmjtfngo=
+		crEmZHo+aB/yJR794iFFAfJQFPo=
 		</data>
 		<key>ios-arm64_x86_64-simulator/CaulySDK.framework/Modules/module.modulemap</key>
 		<data>
@@ -134,23 +134,23 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/CaulySDK.framework/_CodeSignature/CodeResources</key>
 		<data>
-		S5QVG1NcTvMFPE4eOFAKyIWsyAU=
+		CEkqatWkELJzdE4koorPigFWaRA=
 		</data>
 		<key>ios-arm64_x86_64-simulator/dSYMs/CaulySDK.framework.dSYM/Contents/Info.plist</key>
 		<data>
-		ikd2BnMWUXQ8bQUDwpR6eeJydG8=
+		lQmaGP65FOXkovb0BtajJ79ciJQ=
 		</data>
 		<key>ios-arm64_x86_64-simulator/dSYMs/CaulySDK.framework.dSYM/Contents/Resources/DWARF/CaulySDK</key>
 		<data>
-		q40V1RmXjxzYk35Fd+PnlEtUrws=
+		jbanP06mWtHBrgpNjsFORMlC5ms=
 		</data>
 		<key>ios-arm64_x86_64-simulator/dSYMs/CaulySDK.framework.dSYM/Contents/Resources/Relocations/aarch64/CaulySDK.yml</key>
 		<data>
-		xHSUM6iHsopZV92Z3igtW5eRXss=
+		20z4WkHA7dQrV6X3jyTGg0r42Ns=
 		</data>
 		<key>ios-arm64_x86_64-simulator/dSYMs/CaulySDK.framework.dSYM/Contents/Resources/Relocations/x86_64/CaulySDK.yml</key>
 		<data>
-		NsRbIT9NmyPAD9ijbolJ5Wo0gsU=
+		PHyJywdGDFp79IxU2exYxZWtxxI=
 		</data>
 	</dict>
 	<key>files2</key>
@@ -159,14 +159,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			8gyzqzxJ3WF1qgjRqRGDdKBGNsToWZQu5gBYYHbyZg4=
+			13h5qPKiuyNg77tIXNnSOZ3LfmQ+YbdNFK3g6Y4fRkc=
 			</data>
 		</dict>
 		<key>ios-arm64/CaulySDK.framework/Headers/Cauly.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			2eBgGFYADibAa5xlxSWkIoTrLKCr97tKX/C8yVd29+Q=
+			2FQj4REPj2l99Rqr4uP33hPvRr+T6fCjqaXpqvAk0+8=
 			</data>
 		</dict>
 		<key>ios-arm64/CaulySDK.framework/Headers/CaulyAdIdInfo.h</key>
@@ -201,7 +201,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			UN+KykEBULLTTQ8lMVmBWzWSIexkRfqJ6wFC3noTqxU=
+			g/7sBH9/MgJxSdekAJb2gfqq+ClXhrCVODmzjvPJACw=
 			</data>
 		</dict>
 		<key>ios-arm64/CaulySDK.framework/Headers/CaulyNativeAd.h</key>
@@ -222,7 +222,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			d6DWddzMEx7gpUk+NXF1WHqVhXebwEpxTmTrkLgtjzI=
+			rfNXLgzzBQ5QHyM4yTIGhVYmyy91LCL0h1aVpfcL8P8=
 			</data>
 		</dict>
 		<key>ios-arm64/CaulySDK.framework/Headers/CaulySDK.h</key>
@@ -236,7 +236,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			V7w0Y3XyhbL3MJgGKLYaB61eBvy10tk3iA65yGTVVaA=
+			qmNkrJ9ennV725cfm24zqYH72mXtb49e84lbKgvh62w=
 			</data>
 		</dict>
 		<key>ios-arm64/CaulySDK.framework/Modules/module.modulemap</key>
@@ -257,42 +257,42 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			4ROtz+W850yvdcOoQy7wE4akw9B6ulc347H0xXJFsz8=
+			OfQ9+zR9eeoFrxCUqK9/x0hJwxjODZ+PCpIwKgagS1g=
 			</data>
 		</dict>
 		<key>ios-arm64/dSYMs/CaulySDK.framework.dSYM/Contents/Info.plist</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Bk1xY+SYrYH/yCToHuLOORg7EoOOyL61Itab24xD3Ko=
+			NC+dAfKYwrcH3DD87h+Fx+Mx8kS9lxY+mB3jaUXUuIc=
 			</data>
 		</dict>
 		<key>ios-arm64/dSYMs/CaulySDK.framework.dSYM/Contents/Resources/DWARF/CaulySDK</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Y+YNmMaaFXhWk6HAs5znu7swnVN40BmfzEWC62t1E4c=
+			7gXwTz2tcjNxdm3MAUh0uuaS/heIttkc6GixRsQ/Chk=
 			</data>
 		</dict>
 		<key>ios-arm64/dSYMs/CaulySDK.framework.dSYM/Contents/Resources/Relocations/aarch64/CaulySDK.yml</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			kyhaNOK6vjDgZoNMxpiaNo2uwEdK/RMfNBOy1M1Bcdw=
+			OzwQFytsa+XM0yDEBYbo0fjfM4WRHZawQhOg5THq8yM=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/CaulySDK.framework/CaulySDK</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			A7ZmiC4ceOmgWaeTSoRBe4ogWDPvLK34w9aC270r9G0=
+			c2bpjEe1z75WTMyfXkMa4q4NW8McP28NUAHLRVKNH1A=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/CaulySDK.framework/Headers/Cauly.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			2eBgGFYADibAa5xlxSWkIoTrLKCr97tKX/C8yVd29+Q=
+			2FQj4REPj2l99Rqr4uP33hPvRr+T6fCjqaXpqvAk0+8=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/CaulySDK.framework/Headers/CaulyAdIdInfo.h</key>
@@ -327,7 +327,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			UN+KykEBULLTTQ8lMVmBWzWSIexkRfqJ6wFC3noTqxU=
+			g/7sBH9/MgJxSdekAJb2gfqq+ClXhrCVODmzjvPJACw=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/CaulySDK.framework/Headers/CaulyNativeAd.h</key>
@@ -348,7 +348,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			d6DWddzMEx7gpUk+NXF1WHqVhXebwEpxTmTrkLgtjzI=
+			rfNXLgzzBQ5QHyM4yTIGhVYmyy91LCL0h1aVpfcL8P8=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/CaulySDK.framework/Headers/CaulySDK.h</key>
@@ -362,7 +362,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			PNFNkMWD5qXBVdTUJO7ekEL7AV9GyModKXsipVwRwUA=
+			VQCgx0oCl7uuk9LA6Gyw3aDGW6K2uVupgcbzUDo6bcQ=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/CaulySDK.framework/Modules/module.modulemap</key>
@@ -383,35 +383,35 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			zouT23kx8BBy1hzrNwVkiD7po8B2wcblmb+A3rncH4I=
+			4HqevakA01AiYqZph7ha/YjbzhCsUhhkNx8j7ETk1lo=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/dSYMs/CaulySDK.framework.dSYM/Contents/Info.plist</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Bk1xY+SYrYH/yCToHuLOORg7EoOOyL61Itab24xD3Ko=
+			NC+dAfKYwrcH3DD87h+Fx+Mx8kS9lxY+mB3jaUXUuIc=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/dSYMs/CaulySDK.framework.dSYM/Contents/Resources/DWARF/CaulySDK</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			jX7TN/evqt9uvL9Vyt/ZE7vMZf8jqPY6t038kSCTmZk=
+			WK96Zrhk359DqMUO2BMHh1O4kbK0PtBOiKJbMI3pvKc=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/dSYMs/CaulySDK.framework.dSYM/Contents/Resources/Relocations/aarch64/CaulySDK.yml</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Y6WprCqNcLmPdiuNVN/rhvdL7867W5H4XL/b9rEuMBQ=
+			xTVcG+dX/EJc1fwJ6XbiBA5wCPWhZFaHqUQUAFs10Fo=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/dSYMs/CaulySDK.framework.dSYM/Contents/Resources/Relocations/x86_64/CaulySDK.yml</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			XO8togql2OfqN4pZ/Mm67ki97KMlh0keTQ2GXUpH9O0=
+			eYsjXnKlEBkO/S1yUEV/emoFH6GS7JhdfPWltMUWLJU=
 			</data>
 		</dict>
 	</dict>
