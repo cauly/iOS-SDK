@@ -27,7 +27,7 @@
         <!--Isolated-->
         <scene sceneID="fGT-SJ-zsE">
             <objects>
-                <viewController storyboardIdentifier="TestBannerViewController" id="X8F-pH-WOR" customClass="TestBannerViewController" sceneMemberID="viewController">
+                <viewController storyboardIdentifier="TestBannerViewController" id="X8F-pH-WOR" customClass="TestBannerViewController" customModule="CaulySample" customModuleProvider="target" sceneMemberID="viewController">
                     <layoutGuides>
                         <viewControllerLayoutGuide type="top" id="kVH-yo-Jeg"/>
                         <viewControllerLayoutGuide type="bottom" id="Inn-R2-VzZ"/>

@@ -135,6 +135,17 @@
     NSLog(@"willShowInterstitialAd");
 }
 
+// Interstitial 형태의 광고가 화면에 표시되었을 때 (3.1.26 이상)
+- (void)didShowInterstitialAd:(CaulyInterstitialAd *)interstitialAd {
+    NSLog(@"didShowInterstitialAd");
+}
+
+// Interstitial 형태의 광고를 화면에 표시하지 못했을 때 (3.1.26 이상)
+- (void)didFailToShowInterstitialAd:(CaulyInterstitialAd *)interstitialAd errorCode:(int)errorCode errorMsg:(NSString *)errorMsg {
+    NSLog(@"didFailToShowInterstitialAd : %d(%@)", errorCode, errorMsg);
+    _interstitialAd = nil;
+}
+
 // 광고 정보 수신 실패
 - (void)didFailToReceiveInterstitialAd:(CaulyInterstitialAd *)interstitialAd errorCode:(int)errorCode errorMsg:(NSString *)errorMsg {
     NSLog(@"didFailToReceiveInterstitialAd : %d(%@)", errorCode, errorMsg);

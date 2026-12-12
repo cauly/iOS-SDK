@@ -132,6 +132,17 @@ class ViewController: UIViewController, CaulyAdViewDelegate, CaulyInterstitialAd
         NSLog("willShowInterstitialAd");
     }
 
+    // 전면 광고가 화면에 표시되었을 때 (3.1.26 이상)
+    func didShow(_ interstitialAd: CaulyInterstitialAd!) {
+        NSLog("didShowInterstitialAd")
+    }
+
+    // 전면 광고를 화면에 표시하지 못했을 때 (3.1.26 이상)
+    func didFail(toShow interstitialAd: CaulyInterstitialAd!, errorCode: Int32, errorMsg: String!) {
+        NSLog("didFailToShowInterstitialAd : %d(%@)", errorCode, errorMsg ?? "")
+        self.interstitialAd = nil
+    }
+
     // 전면 광고 닫음
     func didClose(_ interstitialAd: CaulyInterstitialAd!) {
         NSLog("didCloseInterstitialAd")

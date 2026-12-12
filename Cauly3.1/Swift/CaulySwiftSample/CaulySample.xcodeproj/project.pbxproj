@@ -26,6 +26,7 @@
 		73C2CFB8305D10D1001A6D56 /* CaulySDK.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 73C2CFB6305D10CA001A6D56 /* CaulySDK.xcframework */; };
 		73C2CFB9305D10D1001A6D56 /* CaulySDK.xcframework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 73C2CFB6305D10CA001A6D56 /* CaulySDK.xcframework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
 		73E7A9252F04E0E900901EE2 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 73E7A9242F04E0E900901EE2 /* ViewController.swift */; };
+		A76B28A4A1ACFCFD41A3BE4C /* TestBannerViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4428493C6AC4BE982216FAB1 /* TestBannerViewController.swift */; };
 		73E7A9292F04E10100901EE2 /* NativeAdViewViewViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 73E7A9272F04E10100901EE2 /* NativeAdViewViewViewController.swift */; };
 		73E7A92A2F04E10100901EE2 /* NativeAdViewViewController.xib in Resources */ = {isa = PBXBuildFile; fileRef = 73E7A9262F04E10100901EE2 /* NativeAdViewViewController.xib */; };
 /* End PBXBuildFile section */
@@ -86,6 +87,7 @@
 		1980DFBC88F248003DA2A3B4 /* CaulySampleTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CaulySampleTests.swift; sourceTree = "<group>"; };
 		73C2CFB6305D10CA001A6D56 /* CaulySDK.xcframework */ = {isa = PBXFileReference; expectedSignature = "AppleDeveloperProgram:55644VM79V:FSN Co., Ltd."; lastKnownFileType = wrapper.xcframework; path = CaulySDK.xcframework; sourceTree = "<group>"; };
 		73E7A9242F04E0E900901EE2 /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
+		4428493C6AC4BE982216FAB1 /* TestBannerViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TestBannerViewController.swift; sourceTree = "<group>"; };
 		73E7A9262F04E10100901EE2 /* NativeAdViewViewController.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = NativeAdViewViewController.xib; sourceTree = "<group>"; };
 		73E7A9272F04E10100901EE2 /* NativeAdViewViewViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NativeAdViewViewViewController.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
@@ -135,6 +137,7 @@
 				1980DD077486B52869797244 /* LaunchScreen.storyboard */,
 				1980D6E7221C84E94A3005B2 /* AppDelegate.swift */,
 				73E7A9242F04E0E900901EE2 /* ViewController.swift */,
+				4428493C6AC4BE982216FAB1 /* TestBannerViewController.swift */,
 				1980DB99262325B1F4A7F279 /* Main.storyboard */,
 				73E7A9282F04E10100901EE2 /* View */,
 			);
@@ -332,6 +335,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				73E7A9252F04E0E900901EE2 /* ViewController.swift in Sources */,
+				A76B28A4A1ACFCFD41A3BE4C /* TestBannerViewController.swift in Sources */,
 				1980D70411A368D7BA1B2C0B /* AppDelegate.swift in Sources */,
 				73E7A9292F04E10100901EE2 /* NativeAdViewViewViewController.swift in Sources */,
 			);
@@ -395,7 +399,7 @@
 				FRAMEWORK_SEARCH_PATHS = "\"${PROJECT_DIR}/CaulySample/cauly\"/**";
 				HEADER_SEARCH_PATHS = "\"${PROJECT_DIR}/CaulySample/cauly\"";
 				INFOPLIST_FILE = CaulySample/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 10.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -463,7 +467,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 10.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
 				ONLY_ACTIVE_ARCH = YES;
@@ -517,7 +521,7 @@
 				FRAMEWORK_SEARCH_PATHS = "\"${PROJECT_DIR}/CaulySample/cauly\"/**";
 				HEADER_SEARCH_PATHS = "\"${PROJECT_DIR}/CaulySample/cauly\"";
 				INFOPLIST_FILE = CaulySample/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 10.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -579,7 +583,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 10.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
 				SDKROOT = iphoneos;
